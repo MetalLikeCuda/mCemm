@@ -15,7 +15,7 @@ mCemm is a GEMM (General Matrix Multiply) kernel generator for Apple Metal which
 To install mCemm run this command.
 
 ```sh
-curl -L -o mCemm.tar.gz https://github.com/MetalLikeCuda/osxiec/releases/download/%s/mCemm.tar.gz && tar -xvzf mCemm.tar.gz && cd mCemm && sudo sh install.sh
+git clone https://github.com/MetalLikeCuda/mCemm.git && cd mCemm && sudo sh install.sh
 ```
 
 replace %s with the latest version
